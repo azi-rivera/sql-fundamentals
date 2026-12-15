@@ -1,44 +1,71 @@
-# SQL Fundamentals
+# SQL Fundamentals – Student Survey Analysis
 
 ## Project Overview
-A hands-on SQL learning project focused on developing foundational
-database management, data retrieval, and data analysis skills using
-a simulated student satisfaction survey dataset.
+
+This project demonstrates foundational SQL and data analysis skills through a simulated student survey dataset. The objective is to practice translating business requirements into SQL queries, analyzing student satisfaction and survey participation, and developing actionable recommendations.
 
 ## Dataset
-The database contains eight fictional student survey records,
-including student IDs, grade levels, schools, satisfaction scores,
-and survey completion statuses.
+
+The project uses two fictional tables:
+
+- `student_surveys` — Student IDs, grade levels, schools, satisfaction scores, and survey completion status.
+- `schools` — School IDs, names, locations, and student populations.
+
+The dataset is simulated for educational purposes and does not contain real student information.
 
 ## Concepts Practiced
-- Database and table creation
-- Primary keys and data types
-- Data insertion using INSERT INTO
-- Data retrieval using SELECT
-- Filtering using WHERE
-- Logical operators (AND, OR, NOT)
-- Sorting using ORDER BY
-- Retrieving unique values using DISTINCT
-- Limiting results using LIMIT
-- Identifying and correcting missing records
 
-## Repository Structure
-- `01_database_setup.sql` - Table creation and initial dataset
-- `02_basic_queries.sql` - SQL exercises and independent assessments
-- `surveys.db` - SQLite database
-- `README.md` - Project documentation
+- Database and table creation
+- Data insertion and modification
+- Data validation and filtering
+- Sorting and column aliases
+- Aggregate functions: COUNT, SUM, AVG, MIN, MAX
+- GROUP BY and HAVING
+- INNER JOIN and LEFT JOIN
+- NULL value handling
+- Percentage calculations
+- Business data analysis and interpretation
+
+## Business Analysis
+
+The project addresses four business questions:
+
+1. How does student satisfaction vary across schools?
+2. What percentage of each school's population completed a survey?
+3. Which students reported low satisfaction?
+4. Which schools warrant further investigation based on satisfaction scores?
+
+## Key Findings
+
+- Washington recorded the highest observed average satisfaction score of 75.5.
+- Lincoln recorded the lowest observed average satisfaction score of 65.0.
+- Madison had no survey responses.
+- District-wide survey participation was approximately 0.095%.
+- The limited sample size prevents reliable conclusions about overall student satisfaction.
+
+## Recommendations
+
+- Improve survey participation through reminders, incentives, and dedicated completion time.
+- Investigate potential survey distribution and accessibility issues at Madison.
+- Conduct follow-up assessments at schools reporting lower satisfaction.
+- Collect a larger, more representative sample before making school-wide decisions.
 
 ## Tools Used
+
+- SQL
 - SQLite
 - Visual Studio Code
-- SQLite3 Editor
-- Git and GitHub
+- Git
+- GitHub
 
-## Learning Progress
-- [x] Block 1 - SQL Fundamentals and Basic Queries
-- [ ] Block 2 - Aggregate Functions and Grouping
-- [ ] Block 3 - Joins and Multiple Tables
+## Learning Approach
+
+This project was developed as a hands-on exercise to refresh and strengthen my foundational SQL and data analysis skills.
+
+I leveraged AI as an interactive learning resource for conceptual explanations, debugging assistance, practice exercises, and code review. My focus was on understanding the logic behind each query rather than simply generating working solutions.
+
+Through this project, I practiced translating business requirements into technical solutions, interpreting results, and recognizing limitations in data.
 
 ## Project Status
-In progress. This repository will be updated as I develop
-more advanced SQL and data analysis skills.
+
+Completed foundational SQL exercises and an introductory business analysis project. This repository reflects my current technical abilities and ongoing commitment to professional development.
